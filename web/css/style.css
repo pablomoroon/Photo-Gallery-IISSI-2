@@ -1,0 +1,113 @@
+h2.photo-title {
+    font-size: 140%;
+    font-family: Arial;
+    text-decoration: underline;
+}
+
+div.photo-block {
+    text-align: center;
+    border: 1px solid rgb(50, 142, 212);
+    border-radius: 5%;
+}
+
+h3.photo-score {
+    font-family: 130%;
+    font-family: monospace;
+}
+
+img.photo-image {
+    max-height: auto;
+    width: 80%;
+}
+
+body.dark {
+    background-color: #222222;
+    color: #eeeeee;
+}
+
+div.gallery-container {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+input,
+select {
+    background-color: #666666;
+    border-color: #999999;
+    color: white;
+}
+
+.input-group>label {
+    display: inline-block;
+    width: 200px;
+    text-align: right;
+}
+
+.input-group {
+    margin-bottom: 0.5em;
+}
+
+div.title-block {
+    text-align: center;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    background-color: #333333;
+}
+
+#title {
+    font-size: 300%;
+    text-decoration: none;
+    color: #BBBBBB;
+    font-family: sans-serif;
+    margin-bottom: 0;
+}
+
+#subtitle {
+    font-size: 120%;
+    font-style: italic;
+    color: #BBBBBB;
+    font-family: monospace;
+}
+
+div.navigation>a {
+    color: white;
+    font-size: 120%;
+    background-color: #555555;
+    font-family: monospace;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 150px;
+}
+
+.btn-nuevo,
+.btn-nuevo:hover,
+.btn-nuevo:active,
+.btn-nuevo:visited,
+.btn-nuevo:focus  {
+    display: inline-block;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    border-radius: .25rem;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out
+    color: #fff;
+    background-color: #0d810b;
+    border-color: #0d810b
+}
+
+img.photo-user-avatar {
+    max-width: 25px;
+    height: auto;
+    border-radius: 50%;
+    }
